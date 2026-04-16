@@ -1,0 +1,96 @@
+.finguard-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 30px;
+  background-color: #0c0e11;
+  min-height: 100vh;
+  padding: 40px;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+
+  // Header & Search
+  .brand-title {
+    font-size: 1.8rem; font-weight: 800;
+    span { color: #00d4ff; }
+  }
+
+  .search-container {
+    position: relative;
+    input {
+      background: #161b22; border: 1px solid #30363d; border-radius: 20px;
+      padding: 10px 20px 10px 45px; color: white; width: 300px; outline: none;
+      &:focus { border-color: #00d4ff; }
+    }
+    i { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #8b949e; }
+  }
+
+  // Balance Card
+  .balance-card {
+    background: #161b22; padding: 30px; border-radius: 20px; border: 1px solid #30363d;
+    max-width: 450px;
+    
+    .label { color: #8b949e; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
+    .balance-value { font-size: 2.8rem; font-weight: 800; margin: 15px 0; letter-spacing: -1px; }
+    
+    .currency-nav {
+      span {
+        color: #5d6675; cursor: pointer; margin-left: 10px; font-size: 0.8rem;
+        &.active { color: #00d4ff; font-weight: bold; }
+      }
+      i { cursor: pointer; color: #8b949e; &:hover { color: #fff; } }
+    }
+    
+    .trend { font-size: 0.9rem; &.up { color: #00ffa3; } }
+  }
+
+  // Tabla Estilo Pro
+  .section-subtitle { font-size: 0.8rem; color: #8b949e; letter-spacing: 1.5px; margin-bottom: 20px; }
+  
+  .pro-table {
+    width: 100%; border-collapse: separate; border-spacing: 0 10px;
+    
+    th { color: #8b949e; font-size: 0.75rem; text-transform: uppercase; padding: 10px; border: none; }
+    
+    tr { 
+      background: #161b22; transition: 0.2s; 
+      &:hover { background: #1c2128; transform: translateY(-2px); }
+    }
+
+    td { 
+      padding: 20px; border-top: 1px solid #30363d; border-bottom: 1px solid #30363d;
+      &:first-child { border-left: 1px solid #30363d; border-radius: 12px 0 0 12px; }
+      &:last-child { border-right: 1px solid #30363d; border-radius: 0 12px 12px 0; }
+    }
+
+    .asset-info {
+      display: flex; align-items: center; gap: 15px;
+      .mini-logo { width: 32px; height: 32px; object-fit: contain; }
+      .name-box {
+        display: flex; flex-direction: column;
+        .full-name { font-weight: 600; font-size: 1rem; }
+        .symbol { color: #8b949e; font-size: 0.75rem; }
+      }
+    }
+
+    .price-cell { font-family: 'Roboto Mono', monospace; font-weight: 700; font-size: 1.1rem; }
+    .trend-badge { font-weight: 600; }
+  }
+
+  // Sidebar
+  .sidebar {
+    .side-panel {
+      background: #161b22; border: 1px solid #30363d; border-radius: 16px; padding: 20px;
+      .panel-title { font-size: 0.85rem; color: #8b949e; text-transform: uppercase; margin-bottom: 20px; }
+      
+      .side-list {
+        list-style: none; padding: 0;
+        li { 
+          padding: 12px 0; border-bottom: 1px solid #21262d; color: #c9d1d9; font-size: 0.9rem;
+          cursor: pointer; &:hover { color: #00d4ff; }
+          &:last-child { border: none; }
+        }
+      }
+      .empty-state { color: #484f58; font-size: 0.85rem; text-align: center; padding: 20px 0; }
+    }
+  }
+}
